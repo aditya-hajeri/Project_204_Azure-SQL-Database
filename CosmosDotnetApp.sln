@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CosmosDotnetApp", "CosmosDotnetApp.csproj", "{721B0C1D-8D4B-6A0C-8804-D616EAE2D931}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{721B0C1D-8D4B-6A0C-8804-D616EAE2D931}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{721B0C1D-8D4B-6A0C-8804-D616EAE2D931}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{721B0C1D-8D4B-6A0C-8804-D616EAE2D931}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{721B0C1D-8D4B-6A0C-8804-D616EAE2D931}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7272085-170C-418F-AA9B-81BFC7061160}
+	EndGlobalSection
+EndGlobal
